@@ -32,7 +32,6 @@ Each program is tested with the two starter arrays and two additional test cases
 ## Repository File Inventory
 * `original.c` — Starter baseline solution using nested loops ($O(n^2)$ time) and an auxiliary array ($O(n)$ space).
 * `optimized_time.c` — Improved single-pass solution tracking the running minimum price ($O(n)$ time, $O(1)$ auxiliary space).
-* `optimized_space.c` — Space-optimized solution removing the extra `bestForBuy` array ($O(n)$ time, $O(1)$ auxiliary space; identical implementation to `optimized_time.c`).
-* `report.pdf` — Written report answering Questions 1–5, including trace tables, complexity comparisons, and AI-use disclosure.
+* `CE101 Homework Report.pdf` — Written report answering Questions 1–5, including trace tables, complexity comparisons, and AI-use disclosure.
 * `screenshots/` — Terminal screenshots showing compilation and test outputs (`test_original.png` and `extra_tests.png`).
 * `README.md` — Overview of the repository, build instructions, and test summary.
